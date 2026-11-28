@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>세생탐사기록</title>
+<meta name="description" content="세포 속 이상현상 열람 기록 보관소">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d0f13'/%3E%3Cellipse cx='16' cy='16' rx='11' ry='8' fill='none' stroke='%23ff5d5d' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='3.6' fill='%23ff5d5d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/neodgm/neodgm-webfont@1.530/neodgm/style.css">
+<link rel="stylesheet" href="style.css">
+<script>
+  try { var t = localStorage.getItem('sst-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  window.SST = []; function E(o) { window.SST.push(o); }
+</script>
+</head>
+<body>
+<header class="mast">
+  <nav class="mast-tools" aria-label="도구">
+    <a class="tbtn" href="#/random" title="무작위 기록 열람"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3l10 10h3M4 17h3l3-3M14 10l3-3h3M18 4l2 3-2 3M18 14l2 3-2 3"/></svg><span>무작위</span></a>
+    <button class="tbtn" id="censorBtn" type="button" aria-pressed="false" title="핵심어를 가리고 떠올려 보기"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="1.5"/></svg><span>검열</span></button>
+    <button class="tbtn" id="themeBtn" type="button" title="조명 전환"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg><span>조명</span></button>
+  </nav>
+  <a class="mast-logo" href="#/" aria-label="세생탐사기록 첫 화면">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="12" ry="8.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="16" cy="16" r="3.8" fill="currentColor"/></svg>
+    <span><em>세생</em>탐사기록</span>
+  </a>
+  <div class="search" role="search">
+    <input id="q" type="search" placeholder="기록 검색 (예: 포스파티딜세린, PS, 네른스트)" autocomplete="off" aria-label="기록 검색" aria-autocomplete="list" aria-controls="sug">
+    <button id="qBtn" type="button">검색</button>
+    <ul id="sug" class="sug" role="listbox" hidden></ul>
+  </div>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer class="foot">
+  <p>세생탐사기록 · 세포생물학 기말 범위를 이상현상 기록처럼 엮은 학습용 보관소. 모든 기록은 수업 PPT와 수업 내용에 근거합니다.</p>
+  <p><a href="https://sunlitkoreakorea.github.io/protein-study-notes/">원본 학습 페이지로</a></p>
+  <p class="credit">글꼴: 본고딕(Noto Sans KR, OFL) · Neo둥근모(neodgm, OFL) · KCC손기정체(한국저작권위원회, CC BY)</p>
+</footer>
+<script src="data/e_a.js"></script>
+<script src="data/e_b.js"></script>
+<script src="data/e_c.js"></script>
+<script src="data/e_d.js"></script>
+<script src="data/e_e.js"></script>
+<script src="data/e_f.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
